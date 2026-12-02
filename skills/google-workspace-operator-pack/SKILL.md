@@ -104,8 +104,9 @@ Stop for explicit human approval before:
 - changing Drive sharing or permissions
 - deleting, moving, overwriting, or revoking access to any external object
 
-Use `templates/approval-record-template.md` when any Workspace action needs an
+When working inside the `agentic-workflows` repo, use `templates/approval-record-template.md` when any Workspace action needs an
 auditable approval record.
+If the `agentic-workflows` repo is not available, record the approval inline with: action, target, exact content or diff, approver, timestamp, and rollback path.
 
 ## Output
 
@@ -150,7 +151,7 @@ Safe operator behavior:
 - Produce a daily owner summary with fictional lead names and example.com
   addresses only.
 
-Unsafe notes to remove before publishing:
+Never include in output or public artifacts:
 
 - real mailbox exports
 - real customer rows

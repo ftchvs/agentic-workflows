@@ -406,7 +406,7 @@ async function checkSkills(paths: string[]): Promise<void> {
 
   for (const path of paths) {
     const skill = await loadSkill(path);
-    const errors = validateSkill(skill, path);
+    const errors = [...validateSkill(skill, path), ...(await findMissingRepoReferences(skill.text))];
 
     if (errors.length > 0) {
       failures += 1;
@@ -687,6 +687,18 @@ async function findExampleReadmes(): Promise<string[]> {
   }
 
   return paths.sort();
+}
+
+async function findMissingRepoReferences(text: string): Promise<string[]> {
+  const errors: string[] = [];
+  const seen = new Set<string>();
+  for (const match of text.matchAll(/`((?:workflows|templates|examples|schema)\/[^`\s<>*]+)`/g)) {
+    const ref = match[1];
+    if (seen.has(ref)) continue;
+    seen.add(ref);
+    if (!(await Bun.file(ref).exists())) errors.push(`referenced repo file not found: ${ref}`);
+  }
+  return errors;
 }
 
 function validateSkill(skill: Skill, path: string): string[] {

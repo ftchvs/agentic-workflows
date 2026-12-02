@@ -45,11 +45,11 @@ Use these artifacts together:
 These examples are documentation-only and use fake IDs:
 
 ```sh
-meta --output json ads adaccount current --ad-account-id act_0000000000
-meta --output json ads campaign list --ad-account-id act_0000000000
-meta --output json ads adset list --ad-account-id act_0000000000
-meta --output json ads creative list --ad-account-id act_0000000000
-meta --output json ads insights list --ad-account-id act_0000000000
+meta --output json ads --ad-account-id act_0000000000 adaccount current
+meta --output json ads --ad-account-id act_0000000000 campaign list
+meta --output json ads --ad-account-id act_0000000000 adset list
+meta --output json ads --ad-account-id act_0000000000 creative list
+meta --output json ads insights get --campaign-id <CAMPAIGN_ID> --date-preset last_7d
 ```
 
 Allowed by default:

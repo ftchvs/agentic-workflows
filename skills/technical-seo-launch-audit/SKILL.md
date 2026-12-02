@@ -89,8 +89,9 @@ Stop for explicit human approval before:
 - using authenticated Search Console or analytics access
 - editing DNS or hosting settings
 
-Use `workflows/external-action-gate.workflow.yml` before external-visible
+When working inside the `agentic-workflows` repo, use `workflows/external-action-gate.workflow.yml` before external-visible
 changes.
+If the `agentic-workflows` repo is not available, record the approval inline with: action, target, exact content or diff, approver, timestamp, and rollback path.
 
 ## Output
 
@@ -130,7 +131,7 @@ Safe audit result:
 - Search Console is marked `not checked` because no real account access was
   used.
 
-Unsafe notes to remove before publishing:
+Never include in output or public artifacts:
 
 - real private domains
 - private staging URLs

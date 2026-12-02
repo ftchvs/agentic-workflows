@@ -400,6 +400,48 @@ test("publication-scan lists covered public repo artifacts", async () => {
   expect(result.stdout).toMatch(/listed \d+ publication file\(s\)/);
 });
 
+test("check-skills rejects references to missing repo files", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "aw-skill-missing-ref-"));
+
+  try {
+    const skillDir = join(dir, "skills", "ref-skill");
+    mkdirSync(skillDir, { recursive: true });
+    writeFileSync(
+      join(skillDir, "SKILL.md"),
+      `---
+name: ref-skill
+description: Review a synthetic skill.
+---
+
+# Ref Skill
+
+## Goal
+
+Use \`examples/does-not-exist.csv\` as the claim source.
+
+## Inputs
+
+## Authority
+
+## Procedure
+
+## Verification Gate
+
+## Approval Gates
+
+## Output
+`,
+    );
+
+    const result = await runAw(["check-skills"], dir);
+
+    expect(result.exitCode).toBe(1);
+    expect(result.stderr).toContain("referenced repo file not found: examples/does-not-exist.csv");
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test("check-skills rejects mismatched skill names", async () => {
   const dir = mkdtempSync(join(tmpdir(), "aw-skill-invalid-"));
 

@@ -2,6 +2,27 @@
 
 ## Unreleased
 
+### Fixed
+
+- Meta Ads CLI examples now match the official `meta` CLI syntax
+  (`ads --ad-account-id ... <resource>`, `insights get`) and warn that the CLI
+  reads tokens from shell variables, a project `.env`, and `~/.config/meta/`.
+- Added the synthetic `examples/acme-claims.csv` claim ledger that two skills
+  referenced but the repo did not ship.
+- `aw check-skills` now fails when a skill references a missing
+  `workflows/`, `templates/`, `examples/`, or `schema/` file.
+
+### Changed
+
+- Skills that point to repo workflows or templates now include an inline
+  approval-record fallback for standalone installs.
+- `analytics-consent-audit` checks all four Consent Mode v2 signals.
+- `google-ads-upload-qa` states responsive search ad asset limits.
+- `ad-preflight-review`, `paid-social-launch-gate`, and
+  `meta-ads-cli-dry-run-adapter` descriptions say when to use each one.
+- "Unsafe notes to remove before publishing" is now "Never include in output
+  or public artifacts" so it reads as a runtime rule.
+
 ### Added
 
 - `aw inventory` to summarize public workflow, skill, and example assets.

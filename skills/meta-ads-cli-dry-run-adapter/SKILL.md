@@ -1,6 +1,6 @@
 ---
 name: meta-ads-cli-dry-run-adapter
-description: Design a dry-run Meta Ads CLI or Marketing API adapter for paid-social operators. Use when the user mentions Meta Ads CLI, Marketing API, Business Manager, system-user token, ad accounts, campaigns, ad sets, ads, creatives, pixels, datasets, catalogs, or insights.
+description: Design a dry-run Meta Ads CLI or Marketing API adapter for paid-social operators. Use for command and API planning, not copy review (ad-preflight-review) or launch readiness (paid-social-launch-gate). Use when the user mentions Meta Ads CLI, Marketing API, Business Manager, system-user token, ad accounts, campaigns, ad sets, ads, creatives, pixels, datasets, catalogs, or insights.
 license: CC-BY-4.0
 metadata:
   category: growth-marketing
@@ -56,7 +56,10 @@ approval for the exact scope and action.
 ## Procedure
 
 1. Confirm the run is dry-run only and uses synthetic data unless real account
-   access is explicitly approved.
+   access is explicitly approved. The official `meta` CLI resolves credentials
+   from flags, shell variables (`ACCESS_TOKEN`, `AD_ACCOUNT_ID`, `BUSINESS_ID`),
+   a project `.env`, then `~/.config/meta/`. Before running any command, confirm
+   none of these hold a real token, or do not execute commands at all.
 2. Map the Meta asset boundary across Business Manager, app, system user, Page,
    ad account, pixel or dataset, catalog, and insights access.
 3. Separate permission needs for:
@@ -72,7 +75,8 @@ approval for the exact scope and action.
    and insights in scope.
 5. Draft JSON/read-only CLI inspection commands with synthetic IDs.
 6. Draft campaign, ad set, ad, and creative payload checklists locally without
-   submitting them.
+   submitting them. When real access is approved for validation only, prefer
+   `--execution-options validate_only` on create or update commands.
 7. Check objective, budget, spend cap, placement, destination, optimization
    event, Page, dataset, catalog, and creative assumptions against the brief.
 8. Define approval gates, fail states, rollback requirements, and artifact
@@ -116,8 +120,9 @@ Stop for explicit human approval before:
 - deleting, pausing, archiving, replacing, disconnecting, revoking, or
   otherwise destructively changing platform assets
 
-Use `templates/approval-record-template.md` when any Meta account action needs
+When working inside the `agentic-workflows` repo, use `templates/approval-record-template.md` when any Meta account action needs
 an auditable approval record.
+If the `agentic-workflows` repo is not available, record the approval inline with: action, target, exact content or diff, approver, timestamp, and rollback path.
 
 ## Output
 
@@ -160,9 +165,9 @@ account.
 Safe command examples:
 
 ```sh
-meta --output json ads adaccount current --ad-account-id act_0000000000
-meta --output json ads campaign list --ad-account-id act_0000000000
-meta --output json ads insights list --ad-account-id act_0000000000
+meta --output json ads --ad-account-id act_0000000000 adaccount current
+meta --output json ads --ad-account-id act_0000000000 campaign list
+meta --output json ads insights get --campaign-id <CAMPAIGN_ID> --date-preset last_7d
 ```
 
 Safe adapter behavior:
@@ -174,7 +179,7 @@ Safe adapter behavior:
 - Stop before authentication, token use, account reads, submission, mutation,
   budget changes, and destructive actions.
 
-Unsafe notes to remove before publishing:
+Never include in output or public artifacts:
 
 - real system-user tokens
 - real app secrets

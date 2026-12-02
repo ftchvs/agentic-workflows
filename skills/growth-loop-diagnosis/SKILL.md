@@ -89,8 +89,9 @@ Stop for explicit human approval before:
 - using private customer or revenue data
 - writing to external tools
 
-Use `workflows/research-to-decision.workflow.yml` for source-heavy research and
+When working inside the `agentic-workflows` repo, use `workflows/research-to-decision.workflow.yml` for source-heavy research and
 `workflows/external-action-gate.workflow.yml` before external-visible action.
+If the `agentic-workflows` repo is not available, record the approval inline with: action, target, exact content or diff, approver, timestamp, and rollback path.
 
 ## Output
 
@@ -136,7 +137,7 @@ Safe diagnosis:
 - Stop condition: no lift in waitlist conversion after a fixed traffic
   threshold.
 
-Unsafe notes to remove before publishing:
+Never include in output or public artifacts:
 
 - real conversion rates
 - private revenue data
