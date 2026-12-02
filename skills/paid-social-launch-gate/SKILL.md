@@ -1,6 +1,6 @@
 ---
 name: paid-social-launch-gate
-description: Prepare a paid-social launch checklist and approval gate before campaigns go live. Use when the user mentions Meta Ads, LinkedIn Ads, TikTok Ads, paid-social launch, campaign activation, creative approval, event mapping, claim substantiation, launch checklist, or scaling a paid-social test.
+description: Prepare a paid-social launch checklist and approval gate before campaigns go live. Use for campaign structure, events, budget, and go-live checks; use ad-preflight-review for copy and claim review. Use when the user mentions Meta Ads, LinkedIn Ads, TikTok Ads, paid-social launch, campaign activation, creative approval, event mapping, claim substantiation, launch checklist, or scaling a paid-social test.
 license: CC-BY-4.0
 metadata:
   category: growth-marketing
@@ -93,7 +93,8 @@ Stop for explicit human approval before:
 - publishing landing-page changes
 - scaling spend
 
-Use `templates/approval-record-template.md` for the launch approval record.
+When working inside the `agentic-workflows` repo, use `templates/approval-record-template.md` for the launch approval record.
+If the `agentic-workflows` repo is not available, record the approval inline with: action, target, exact content or diff, approver, timestamp, and rollback path.
 
 ## Output
 
@@ -132,7 +133,7 @@ Safe gate result:
   results are excluded.
 - The report stops before upload, submission, enablement, or spend scaling.
 
-Unsafe notes to remove before publishing:
+Never include in output or public artifacts:
 
 - real platform account names
 - real pixel IDs

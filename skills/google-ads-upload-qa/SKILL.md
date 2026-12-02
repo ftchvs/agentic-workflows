@@ -56,8 +56,9 @@ an ad account without explicit approval for the exact action.
    match the brief.
 6. Verify final URLs use approved domains and route to the intended landing
    pages.
-7. Check responsive search ads for enough unique headlines and descriptions,
-   no duplicate pinning conflicts, and no unsupported claims.
+7. Check responsive search ads for 3 to 15 unique headlines (30 characters
+   max) and 2 to 4 descriptions (90 characters max), no duplicate pinning
+   conflicts, and no unsupported claims.
 8. Check keyword match types, negatives, competitor terms, and low-intent terms.
 9. Check that sitelinks, callouts, and structured snippets match the offer.
 10. Verify conversion readiness separately from upload readiness.
@@ -94,7 +95,8 @@ Stop for explicit human approval before:
 - enabling campaigns, ad groups, ads, or assets
 - changing budgets, bids, targeting, or account settings
 
-Use `templates/approval-record-template.md` for the exact approval record.
+When working inside the `agentic-workflows` repo, use `templates/approval-record-template.md` for the exact approval record.
+If the `agentic-workflows` repo is not available, record the approval inline with: action, target, exact content or diff, approver, timestamp, and rollback path.
 
 ## Output
 
@@ -136,7 +138,7 @@ Safe findings:
   used.
 - The report says "preview in Google Ads Editor before posting" and stops.
 
-Unsafe notes to remove before publishing:
+Never include in output or public artifacts:
 
 - real customer IDs
 - real budgets

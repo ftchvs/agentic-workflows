@@ -86,8 +86,9 @@ Stop for explicit human approval before:
 - creating tracker issues, docs, or external-facing campaign assets
 - using unverified claims in ads, landing pages, or public posts
 
-Use `workflows/external-action-gate.workflow.yml` before external-visible
+When working inside the `agentic-workflows` repo, use `workflows/external-action-gate.workflow.yml` before external-visible
 changes.
+If the `agentic-workflows` repo is not available, record the approval inline with: action, target, exact content or diff, approver, timestamp, and rollback path.
 
 ## Output
 
@@ -132,7 +133,7 @@ Safe context notes:
   informational disclaimer.
 - Proof points are synthetic and marked as examples.
 
-Unsafe notes to remove before publishing:
+Never include in output or public artifacts:
 
 - real customer quotes
 - private sales notes

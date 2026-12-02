@@ -55,8 +55,11 @@ tags, edit consent policies, upload containers, or mutate ad-platform accounts.
    requirements.
 2. Identify where tags are installed: source code, rendered HTML, tag manager,
    inline scripts, or third-party loaders.
-3. Inspect default consent before the user makes a choice. Record whether
-   analytics and ad storage start as granted, denied, or unknown.
+3. Inspect default consent before the user makes a choice. Record each Google
+   Consent Mode v2 signal separately: `analytics_storage`, `ad_storage`,
+   `ad_user_data`, and `ad_personalization` (granted, denied, or unknown).
+   Missing `ad_user_data` or `ad_personalization` is a finding for EEA and UK
+   traffic.
 4. Inspect stored consent after accept, reject, and custom-save paths. Note
    whether preferences are stored in cookies, localStorage, server state, or a
    consent platform.
@@ -76,7 +79,8 @@ tags, edit consent policies, upload containers, or mutate ad-platform accounts.
 The report must include evidence for each layer:
 
 - **Tag inventory:** which scripts or containers are present.
-- **Default consent:** state before interaction.
+- **Default consent:** state of all four Consent Mode v2 signals before
+  interaction.
 - **Preference persistence:** where consent is stored and whether it survives
   refresh.
 - **Runtime update:** whether the same tab receives consent updates.
@@ -99,7 +103,8 @@ Stop for explicit human approval before:
 - accepting cookies or consent on behalf of real users
 - publishing privacy-policy or cookie-policy changes
 
-Use `workflows/external-action-gate.workflow.yml` for any external write.
+When working inside the `agentic-workflows` repo, use `workflows/external-action-gate.workflow.yml` for any external write.
+If the `agentic-workflows` repo is not available, record the approval inline with: action, target, exact content or diff, approver, timestamp, and rollback path.
 
 ## Output
 
@@ -139,7 +144,8 @@ Scenario: Acme Sleep has a consent banner and wants to verify that
 
 Safe audit notes:
 
-- The default consent state is `analytics_storage=denied`.
+- The default consent state is `analytics_storage=denied`, `ad_storage=denied`,
+  `ad_user_data=denied`, and `ad_personalization=denied`.
 - The stored preference uses a fictional key:
   `acme_consent_preferences`.
 - A same-tab event named `acme-consent-update` updates the runtime analytics
@@ -147,7 +153,7 @@ Safe audit notes:
 - A browser extension blocks GA4 script loading even when consent is granted,
   so the report separates "user consent granted" from "script loaded."
 
-Unsafe notes to remove before publishing:
+Never include in output or public artifacts:
 
 - real domains
 - real measurement IDs

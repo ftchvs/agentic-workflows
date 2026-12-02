@@ -82,7 +82,8 @@ Stop for explicit human approval before:
 - making regulated claims
 - sending DMs or comments
 
-Use `workflows/external-action-gate.workflow.yml` before any platform action.
+When working inside the `agentic-workflows` repo, use `workflows/external-action-gate.workflow.yml` before any platform action.
+If the `agentic-workflows` repo is not available, record the approval inline with: action, target, exact content or diff, approver, timestamp, and rollback path.
 
 ## Output
 
@@ -119,7 +120,7 @@ Safe rewrite:
 > learn about next. It is informational only and does not diagnose medical
 > conditions.
 
-Unsafe notes to remove before publishing:
+Never include in output or public artifacts:
 
 - real customer names
 - private metrics

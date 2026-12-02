@@ -1,6 +1,6 @@
 ---
 name: ad-preflight-review
-description: Preflight ad copy, landing pages, claims, disclosures, creative metadata, and launch materials before ads ship. Use when the user mentions ad review, paid social preflight, Meta Ads, Google Ads, LinkedIn Ads, TikTok Ads, landing-page mismatch, regulated claims, testimonials, health claims, financial claims, or creative compliance review.
+description: Preflight ad copy, landing pages, claims, disclosures, creative metadata, and launch materials before ads ship. Use for copy and claim review; use paid-social-launch-gate for campaign settings and go-live checks. Use when the user mentions ad review, paid social preflight, Meta Ads, Google Ads, LinkedIn Ads, TikTok Ads, landing-page mismatch, regulated claims, testimonials, health claims, financial claims, or creative compliance review.
 license: CC-BY-4.0
 metadata:
   category: growth-marketing
@@ -96,7 +96,8 @@ Stop for explicit human approval before:
 - changing platform event mapping
 - using real customer or testimonial claims
 
-Use `workflows/external-action-gate.workflow.yml` before any external action.
+When working inside the `agentic-workflows` repo, use `workflows/external-action-gate.workflow.yml` before any external action.
+If the `agentic-workflows` repo is not available, record the approval inline with: action, target, exact content or diff, approver, timestamp, and rollback path.
 
 ## Output
 
@@ -139,7 +140,7 @@ Safe preflight result:
   minute. Informational only."
 - Approval required: legal and platform-policy review before any submission.
 
-Unsafe notes to remove before publishing:
+Never include in output or public artifacts:
 
 - real ad account names
 - real customer claims
