@@ -131,6 +131,8 @@ Safe audit result:
 - Search Console is marked `not checked` because no real account access was
   used.
 
+## Safety
+
 Never include in output or public artifacts:
 
 - real private domains

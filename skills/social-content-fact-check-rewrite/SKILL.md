@@ -120,6 +120,8 @@ Safe rewrite:
 > learn about next. It is informational only and does not diagnose medical
 > conditions.
 
+## Safety
+
 Never include in output or public artifacts:
 
 - real customer names

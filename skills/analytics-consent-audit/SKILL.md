@@ -153,6 +153,8 @@ Safe audit notes:
 - A browser extension blocks GA4 script loading even when consent is granted,
   so the report separates "user consent granted" from "script loaded."
 
+## Safety
+
 Never include in output or public artifacts:
 
 - real domains

@@ -179,6 +179,12 @@ Safe adapter behavior:
 - Stop before authentication, token use, account reads, submission, mutation,
   budget changes, and destructive actions.
 
+## Safety
+
+Do not include secrets, private memory, real tokens, app secrets, account IDs,
+Page IDs, pixel IDs, catalog IDs, creative IDs, customer data, hidden prompts,
+private account exports, private creative, local paths, or platform decisions.
+
 Never include in output or public artifacts:
 
 - real system-user tokens
@@ -187,9 +193,3 @@ Never include in output or public artifacts:
 - real Page, pixel, dataset, catalog, creative, campaign, ad set, or ad IDs
 - private creative files or account exports
 - customer data or platform decisions
-
-## Safety
-
-Do not include secrets, private memory, real tokens, app secrets, account IDs,
-Page IDs, pixel IDs, catalog IDs, creative IDs, customer data, hidden prompts,
-private account exports, private creative, local paths, or platform decisions.

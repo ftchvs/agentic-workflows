@@ -138,6 +138,8 @@ Safe findings:
   used.
 - The report says "preview in Google Ads Editor before posting" and stops.
 
+## Safety
+
 Never include in output or public artifacts:
 
 - real customer IDs

@@ -137,6 +137,8 @@ Safe diagnosis:
 - Stop condition: no lift in waitlist conversion after a fixed traffic
   threshold.
 
+## Safety
+
 Never include in output or public artifacts:
 
 - real conversion rates

@@ -140,6 +140,8 @@ Safe preflight result:
   minute. Informational only."
 - Approval required: legal and platform-policy review before any submission.
 
+## Safety
+
 Never include in output or public artifacts:
 
 - real ad account names

@@ -133,6 +133,8 @@ Safe gate result:
   results are excluded.
 - The report stops before upload, submission, enablement, or spend scaling.
 
+## Safety
+
 Never include in output or public artifacts:
 
 - real platform account names

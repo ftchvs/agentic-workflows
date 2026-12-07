@@ -133,6 +133,8 @@ Safe context notes:
   informational disclaimer.
 - Proof points are synthetic and marked as examples.
 
+## Safety
+
 Never include in output or public artifacts:
 
 - real customer quotes

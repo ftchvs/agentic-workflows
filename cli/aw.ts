@@ -107,6 +107,7 @@ const SKILL_REQUIRED_SECTIONS = [
   "## Verification Gate",
   "## Approval Gates",
   "## Output",
+  "## Safety",
 ];
 
 const EVAL_REQUIRED_FIELDS: Array<keyof EvalFixture> = [
