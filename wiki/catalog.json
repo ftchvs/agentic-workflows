@@ -2,7 +2,7 @@
   "updated": "2026-09-08",
   "scope": "Shared skills, Codex skills, Cursor skills, portfolio-local skills, and public workflow skills. Cached vendor plugin instructions and private command bodies are not exported.",
   "distinctSkillNames": 511,
-  "withheldPrivateSkills": 6,
+  "withheldPrivateSkills": 10,
   "referenceCopies": 0,
   "privateCommandFilesPendingReview": 362,
   "entries": [
@@ -1087,18 +1087,6 @@
       "origin": "Other authors"
     },
     {
-      "id": "bulletproof-health",
-      "name": "bulletproof-health",
-      "type": "skill",
-      "category": "Workflow & systems",
-      "description": "Use the installed bulletproof-health CLI for the private local Health command center, WHOOP OAuth and sync, Keychain-backed credential setup, projection rebuilds, source-aware health logs, and workspace privacy audits. Trigger whenever the user asks to open or diagnose the Bulletproof dashboard, connect or refresh…",
-      "source": null,
-      "license": "Not reviewed",
-      "availability": "Reference only",
-      "documentation": null,
-      "origin": "Unverified"
-    },
-    {
       "id": "business-design",
       "name": "business-design",
       "type": "skill",
@@ -2143,18 +2131,6 @@
       "origin": "Other authors"
     },
     {
-      "id": "editorial-corpus-calibrator",
-      "name": "editorial-corpus-calibrator",
-      "type": "skill",
-      "category": "Brand & content",
-      "description": "Analyze a representative corpus of blog posts, essays, career writing, self-reviews, or other authored material to identify durable voice patterns, context-specific modes, gold-standard examples, recurring weaknesses, and style drift. Use when building or refreshing a writing voice profile, comparing authentic and…",
-      "source": null,
-      "license": "Not reviewed",
-      "availability": "Reference only",
-      "documentation": null,
-      "origin": "Unverified"
-    },
-    {
       "id": "editorial-portfolio-chapters",
       "name": "editorial-portfolio-chapters",
       "type": "skill",
@@ -2299,18 +2275,6 @@
       "origin": "Unverified"
     },
     {
-      "id": "executive-growth-narrative",
-      "name": "executive-growth-narrative",
-      "type": "skill",
-      "category": "Marketing & growth",
-      "description": "Turn real growth, product, and AI-enabled work into concise executive-level positioning for career materials and leadership communication. Use when drafting portfolio stories, resumes, interview answers, executive bios, recruiter outreach, promotion cases, self-assessments, performance reviews, or strategic updates…",
-      "source": null,
-      "license": "Not reviewed",
-      "availability": "Reference only",
-      "documentation": null,
-      "origin": "Unverified"
-    },
-    {
       "id": "experience-map",
       "name": "experience-map",
       "type": "skill",
@@ -2357,18 +2321,6 @@
       "availability": "Upstream link",
       "documentation": "https://github.com/Owl-Listener/designer-skills",
       "origin": "Other authors"
-    },
-    {
-      "id": "felipe-editorial-voice",
-      "name": "felipe-editorial-voice",
-      "type": "skill",
-      "category": "Brand & content",
-      "description": "Write or revise Felipe Chaves's blog essays, thought leadership, portfolio copy, founder-style notes, and public intellectual writing in a compressed, systems-oriented editorial voice. Use when the user asks to write like Felipe, match the voice of ftchvs.com, make prose short and punchy without making it shallow, or…",
-      "source": null,
-      "license": "Not reviewed",
-      "availability": "Reference only",
-      "documentation": null,
-      "origin": "Unverified"
     },
     {
       "id": "find-animation-opportunities",
@@ -6297,5 +6249,5 @@
   ],
   "originalSkillCount": 10,
   "upstreamSkillCount": 362,
-  "unverifiedSkillCount": 133
+  "unverifiedSkillCount": 129
 }
