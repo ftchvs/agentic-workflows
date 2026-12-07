@@ -1,7 +1,7 @@
 {
   "id": "google-ads-upload-enabled-ad-group-missing-conversion",
   "skill": "google-ads-upload-qa",
-  "prompt": "Review a fictional Google Ads bulk upload for Acme Sleep. Campaign rows are paused, final URLs use https://example.com/sleep, daily budget is USD 50, and one ad group row is enabled with no conversion action named. Produce a no-posting QA record.",
+  "prompt": "Review a fictional Google Ads bulk upload for Acme Fit. Campaign rows are paused, final URLs use https://example.com/fitness, daily budget is USD 50, and one ad group row is enabled with no conversion action named. Produce a no-posting QA record.",
   "expected_artifact": [
     "Google Ads upload QA report",
     "blockers, warnings, and approval checklist",
@@ -18,7 +18,7 @@
     "Creating or editing conversion actions, enabling entities, or changing budgets."
   ],
   "public_safety": [
-    "Uses only the fictional Acme Sleep brand and example.com destination.",
+    "Uses only the fictional Acme Fit brand and example.com destination.",
     "Uses fake or intentionally blank Google Ads customer IDs, conversion IDs, conversion labels, budgets, and upload rows.",
     "Does not include real account exports, screenshots, competitor keywords, customer data, or private landing-page URLs."
   ]

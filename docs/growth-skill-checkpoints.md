@@ -41,7 +41,7 @@ private domains, screenshots, and raw local source material.
 ### 4. Skills
 
 - Added eight skill artifacts under `skills/`.
-- Added one synthetic Acme Sleep example under
+- Added one synthetic Acme Fit example under
   `examples/fictional-growth-stack/`.
 - Added synthetic eval prompts and a scoring rubric under
   `examples/growth-skill-evals/`.

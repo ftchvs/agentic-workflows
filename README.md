@@ -241,7 +241,7 @@ Current skills:
 Use [growth skill eval prompts](examples/growth-skill-evals/README.md),
 [operator skill eval prompts](examples/operator-skill-evals/README.md), and
 the machine-readable eval fixtures beside them to test skills with synthetic
-Acme Sleep or Acme Repair scenarios and a shared scoring rubric.
+Acme Fit or Acme Repair scenarios and a shared scoring rubric.
 
 Validate skills and public-facing files with:
 

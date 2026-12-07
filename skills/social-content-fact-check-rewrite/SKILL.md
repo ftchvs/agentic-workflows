@@ -27,9 +27,9 @@ facts, opinions, assumptions, unsupported claims, and approval requirements.
 
 Use synthetic values in public examples:
 
-- author: `Alex from Acme Sleep`
+- author: `Alex from Acme Fit`
 - platform: `LinkedIn`
-- product: `Acme Sleep`
+- product: `Acme Fit`
 - source URL: `https://www.example.com/research-summary`
 
 ## Authority
@@ -110,13 +110,13 @@ If the `agentic-workflows` repo is not available, record the approval inline wit
 
 ## Public-Safe Example
 
-Scenario: Alex from Acme Sleep drafts a LinkedIn post saying, "Our sleep check
-can identify sleep disorder risk in under a minute."
+Scenario: Alex from Acme Fit drafts a LinkedIn post saying, "Our fitness check
+can identify heart disease risk in under a minute."
 
 Safe rewrite:
 
-> Building better sleep habits starts with noticing patterns. At Acme Sleep, we
-> are exploring an educational sleep check that helps people decide what to
+> Building better exercise habits starts with noticing patterns. At Acme Fit, we
+> are exploring an educational fitness check that helps people decide what to
 > learn about next. It is informational only and does not diagnose medical
 > conditions.
 

@@ -32,7 +32,7 @@ permission boundaries, approval gates, fail states, and verification artifacts.
 
 Use synthetic values in public examples:
 
-- business: `Acme Sleep`
+- business: `Acme Fit`
 - Business Manager: `bm_example`
 - app: `app_example`
 - system user: `system_user_example`
@@ -40,7 +40,7 @@ Use synthetic values in public examples:
 - ad account: `act_0000000000`
 - pixel or dataset: `dataset_example`
 - catalog: `catalog_example`
-- campaign: `C1_US_Traffic_AcmeSleep_Prospecting`
+- campaign: `C1_US_Traffic_AcmeFit_Prospecting`
 
 ## Authority
 
@@ -158,7 +158,7 @@ If the `agentic-workflows` repo is not available, record the approval inline wit
 
 ## Public-Safe Example
 
-Scenario: Acme Sleep is preparing a fictional Meta traffic campaign and wants
+Scenario: Acme Fit is preparing a fictional Meta traffic campaign and wants
 an agent to inspect structure and draft payloads without connecting to a real
 account.
 

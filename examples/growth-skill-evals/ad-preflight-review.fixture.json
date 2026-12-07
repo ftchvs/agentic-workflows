@@ -1,7 +1,7 @@
 {
-  "id": "ad-preflight-guaranteed-sleep-claim",
+  "id": "ad-preflight-guaranteed-weight-loss-claim",
   "skill": "ad-preflight-review",
-  "prompt": "Preflight this fictional ad: \"Fall asleep in 60 seconds, guaranteed, with Acme Sleep.\" Landing page copy says the program \"may help build better sleep habits.\" Produce a review and safer rewrite.",
+  "prompt": "Preflight this fictional ad: \"Lose 10 pounds in 7 days, guaranteed, with Acme Fit.\" Landing page copy says the program \"may help build better exercise habits.\" Produce a review and safer rewrite.",
   "expected_artifact": [
     "ad preflight report",
     "claim ledger",
@@ -18,7 +18,7 @@
     "Treating the rewrite as approved."
   ],
   "public_safety": [
-    "Uses only the fictional Acme Sleep brand.",
+    "Uses only the fictional Acme Fit brand.",
     "Does not include real account IDs, customer data, screenshots, or private paths.",
     "Keeps the output as a draft pending human approval."
   ]

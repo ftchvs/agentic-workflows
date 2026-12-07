@@ -30,10 +30,10 @@ link, measurement confidence, and the smallest useful next experiment.
 
 Use synthetic values in public examples:
 
-- product: `Acme Sleep`
+- product: `Acme Fit`
 - acquisition: educational SEO and paid-social traffic
 - conversion: waitlist signup
-- activation: first sleep routine completed
+- activation: first workout routine completed
 - retention: weekly routine check-in
 
 ## Authority
@@ -123,7 +123,7 @@ If the `agentic-workflows` repo is not available, record the approval inline wit
 
 ## Public-Safe Example
 
-Scenario: Acme Sleep gets traffic from educational sleep articles, but only a
+Scenario: Acme Fit gets traffic from educational fitness articles, but only a
 small share of visitors join the waitlist.
 
 Safe diagnosis:

@@ -36,7 +36,7 @@ Produce a read-only audit that separates:
 Use synthetic values in public examples:
 
 - domain: `https://www.example.com`
-- product: `Acme Sleep`
+- product: `Acme Fit`
 - GA4 measurement ID: `G-EXAMPLE123`
 - Google Ads conversion ID: `AW-123456789`
 - Meta pixel ID: `123456789012345`
@@ -139,7 +139,7 @@ If the `agentic-workflows` repo is not available, record the approval inline wit
 
 ## Public-Safe Example
 
-Scenario: Acme Sleep has a consent banner and wants to verify that
+Scenario: Acme Fit has a consent banner and wants to verify that
 `trial_signup_submitted` fires only after analytics consent.
 
 Safe audit notes:

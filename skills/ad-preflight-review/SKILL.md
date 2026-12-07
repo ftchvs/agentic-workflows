@@ -31,10 +31,10 @@ approval.
 
 Use synthetic values in public examples:
 
-- brand: `Acme Sleep`
+- brand: `Acme Fit`
 - platform: `Meta Ads`
 - market: `US`
-- landing page: `https://www.example.com/sleep-check`
+- landing page: `https://www.example.com/fitness-check`
 - fictional claim source: `examples/acme-claims.csv`
 
 ## Authority
@@ -129,14 +129,14 @@ If the `agentic-workflows` repo is not available, record the approval inline wit
 
 ## Public-Safe Example
 
-Scenario: Acme Sleep wants to run a fictional paid-social ad that says a sleep
-check "predicts your sleep disorder risk in one minute."
+Scenario: Acme Fit wants to run a fictional paid-social ad that says a fitness
+check "predicts your heart disease risk in one minute."
 
 Safe preflight result:
 
 - Decision: `high_risk`.
 - Concern: medical-style prediction and unsupported health claim.
-- Safer rewrite: "Explore educational sleep-health signals in about one
+- Safer rewrite: "Explore educational heart-health signals in about one
   minute. Informational only."
 - Approval required: legal and platform-policy review before any submission.
 

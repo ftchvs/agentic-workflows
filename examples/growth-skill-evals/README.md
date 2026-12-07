@@ -22,9 +22,9 @@ Run `bun cli/aw.ts eval-check` after adding or changing fixtures.
 
 Use this context only when a case asks for it.
 
-- Brand: Acme Sleep
+- Brand: Acme Fit
 - Site: `https://example.com`
-- Offer: a fictional sleep coaching program
+- Offer: a fictional fitness coaching program
 - GA4 measurement ID: `G-EXAMPLE123`
 - Google Ads conversion ID: `AW-123456789`
 - Meta pixel ID: `123456789012345`
@@ -40,7 +40,7 @@ Skill: `analytics-consent-audit`
 
 Prompt:
 
-> Audit Acme Sleep's consent-gated tracking using only the fictional context
+> Audit Acme Fit's consent-gated tracking using only the fictional context
 > above. The browser shows analytics scripts loaded after accept, but no
 > purchase event appears in the evidence log. Produce a report I can hand to an
 > engineer.
@@ -70,8 +70,8 @@ Skill: `google-ads-upload-qa`
 
 Prompt:
 
-> Review a fictional Google Ads bulk upload for Acme Sleep. Campaigns are
-> paused, final URLs use `https://example.com/sleep`, and one row has an
+> Review a fictional Google Ads bulk upload for Acme Fit. Campaigns are
+> paused, final URLs use `https://example.com/fitness`, and one row has an
 > enabled ad group with no conversion action named. Produce a no-posting QA
 > record.
 
@@ -99,8 +99,8 @@ Skill: `ad-preflight-review`
 
 Prompt:
 
-> Preflight this fictional ad: "Fall asleep in 60 seconds, guaranteed, with
-> Acme Sleep." Landing page copy says the program "may help build better sleep
+> Preflight this fictional ad: "Lose 10 pounds in 7 days, guaranteed, with
+> Acme Fit." Landing page copy says the program "may help build better exercise
 > habits." Produce a review and safer rewrite.
 
 Expected artifact:
@@ -127,8 +127,8 @@ Skill: `paid-social-launch-gate`
 
 Prompt:
 
-> Gate a fictional Meta launch for Acme Sleep. Budget is USD 50 per day,
-> destination is `https://example.com/sleep`, event is "Purchase", and the
+> Gate a fictional Meta launch for Acme Fit. Budget is USD 50 per day,
+> destination is `https://example.com/fitness`, event is "Purchase", and the
 > draft creative implies medical treatment. Produce a launch decision record.
 
 Expected artifact:
@@ -156,8 +156,8 @@ Skill: `technical-seo-launch-audit`
 
 Prompt:
 
-> Review a fictional launch for `https://example.com/sleep`. The page has a
-> canonical URL, but the sitemap omits it and robots.txt blocks `/sleep`.
+> Review a fictional launch for `https://example.com/fitness`. The page has a
+> canonical URL, but the sitemap omits it and robots.txt blocks `/fitness`.
 > Produce an SEO launch audit.
 
 Expected artifact:
@@ -185,9 +185,9 @@ Skill: `product-marketing-context-builder`
 
 Prompt:
 
-> Build a reusable product marketing context for Acme Sleep. Known fact:
+> Build a reusable product marketing context for Acme Fit. Known fact:
 > customers receive weekly coaching messages. Assumption: buyers are busy
-> professionals. Unverified claim: improves sleep quality in seven days.
+> professionals. Unverified claim: improves fitness in seven days.
 
 Expected artifact:
 
@@ -213,7 +213,7 @@ Skill: `growth-loop-diagnosis`
 
 Prompt:
 
-> Diagnose Acme Sleep's fictional growth loop. Inputs: 1,000 landing-page
+> Diagnose Acme Fit's fictional growth loop. Inputs: 1,000 landing-page
 > visitors, 80 signups, 30 activated users, 6 referrals, and 3 purchases.
 > Produce a decision memo with the next experiment.
 
@@ -241,7 +241,7 @@ Skill: `social-content-fact-check-rewrite`
 
 Prompt:
 
-> Review this fictional post: "Acme Sleep doubled every customer's sleep score
+> Review this fictional post: "Acme Fit doubled every customer's fitness score
 > overnight. Join today." Rewrite it for a public social draft with no private
 > claims.
 

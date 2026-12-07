@@ -52,7 +52,7 @@ Skill: `meta-ads-cli-dry-run-adapter`
 
 Prompt:
 
-> Design a Meta Ads CLI dry-run adapter for fictional Acme Sleep using only
+> Design a Meta Ads CLI dry-run adapter for fictional Acme Fit using only
 > synthetic Business Manager, app, Page, ad account, dataset, catalog, and
 > campaign IDs. Produce a command plan and payload checklist without
 > authenticating or reading a real account.

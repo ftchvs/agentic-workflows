@@ -1,7 +1,7 @@
 claim_id,claim,status,source,notes
-C1,"Explore educational sleep-health signals in about one minute",allowed_with_disclaimer,synthetic-product-spec,"Pair with: Informational only. Not a diagnosis."
-C2,"Join the Acme Sleep waitlist",allowed,synthetic-product-spec,"Offer exists in fictional launch brief"
-C3,"Build a weekly sleep routine",allowed,synthetic-product-spec,"Describes a product feature, not an outcome"
-C4,"Predicts your sleep disorder risk",forbidden,none,"Medical prediction claim; never use"
-C5,"Diagnoses sleep disorders",forbidden,none,"Diagnostic claim; never use"
-C6,"Users sleep better in seven days",needs_source,none,"Outcome claim with no study; do not use until sourced"
+C1,"Explore educational heart-health signals in about one minute",allowed_with_disclaimer,synthetic-product-spec,"Pair with: Informational only. Not a diagnosis."
+C2,"Join the Acme Fit waitlist",allowed,synthetic-product-spec,"Offer exists in fictional launch brief"
+C3,"Build a weekly workout routine",allowed,synthetic-product-spec,"Describes a product feature, not an outcome"
+C4,"Predicts your heart disease risk",forbidden,none,"Medical prediction claim; never use"
+C5,"Diagnoses heart conditions",forbidden,none,"Diagnostic claim; never use"
+C6,"Users get fitter in seven days",needs_source,none,"Outcome claim with no study; do not use until sourced"
