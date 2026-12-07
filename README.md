@@ -9,7 +9,7 @@ work.
 ## What this is
 
 For a browsable reference, see the [skills and workflows wiki](wiki/README.md):
-505 distinct skill entries and 19 workflow playbooks. Original skills are
+501 distinct skill entries and 19 workflow playbooks. Original skills are
 published here; other authors' skills link to their original repositories.
 Unverified ownership stays separate and is not claimed as original work.
 
