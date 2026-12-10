@@ -51,7 +51,7 @@ Local raw material reviewed and generalized:
 
 All private names, client/employer references, account identifiers, private
 domains, budgets, screenshots, and local paths must be rewritten before any
-material is committed here. Use fictional examples such as Acme Sleep,
+material is committed here. Use fictional examples such as Acme Fit,
 example.com URLs, fake ad IDs, fake GA4 IDs, and fake campaign budgets.
 
 ## Ranking
@@ -62,7 +62,7 @@ example.com URLs, fake ad IDs, fake GA4 IDs, and fake campaign budgets.
    - Repo fit: Excellent. It is an operating loop with read-only diagnosis,
      browser/runtime checks, concrete artifacts, and no default external write.
    - Public-safe rewrite: Replace all site-specific names, storage keys, and
-     URLs with Acme Sleep and example.com.
+     URLs with Acme Fit and example.com.
    - Verification gate: Separate consent default, stored preference, runtime
      script load, event dispatch, platform receipt, extension behavior, and
      privacy-page controls.
@@ -123,7 +123,7 @@ example.com URLs, fake ad IDs, fake GA4 IDs, and fake campaign budgets.
    - Value: Medium-high. Many marketing skills degrade without stable product,
      audience, proof, and voice context.
    - Repo fit: Strong as a foundational context artifact.
-   - Public-safe rewrite: Publish a template and synthetic Acme Sleep context,
+   - Public-safe rewrite: Publish a template and synthetic Acme Fit context,
      not any real product profile.
    - Verification gate: Context must distinguish facts, assumptions, claims,
      proof points, and forbidden language.
@@ -149,7 +149,7 @@ example.com URLs, fake ad IDs, fake GA4 IDs, and fake campaign budgets.
 
 Start with the first three skills in small commits:
 
-1. Add `analytics-consent-audit` with a synthetic Acme Sleep example.
+1. Add `analytics-consent-audit` with a synthetic Acme Fit example.
 2. Add `google-ads-upload-qa` with a paused-by-default upload QA checklist.
 3. Add `ad-preflight-review` with conservative policy and claim-review
    language.
@@ -174,7 +174,7 @@ The first implementation branch added all eight ranked skills:
   `ad-preflight-review`, `paid-social-launch-gate`, and
   `technical-seo-launch-audit`, `product-marketing-context-builder`,
   `growth-loop-diagnosis`, and `social-content-fact-check-rewrite`
-- a synthetic Acme Sleep growth-stack example
+- a synthetic Acme Fit growth-stack example
 - synthetic eval prompts and a scoring rubric for all eight growth skills
 - a public-safe examples index under `examples/README.md`
 - a lightweight `CHANGELOG.md` with unreleased public-facing notes

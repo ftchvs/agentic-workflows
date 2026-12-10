@@ -8,7 +8,7 @@ the source. This wiki expands the original seven-library design catalog.
 | Material | Count | What you can use |
 | --- | ---: | --- |
 | Distinct skill names reviewed | 511 | Inventory denominator |
-| Public skill entries | 505 | Names, short descriptions, categories, and available sources |
+| Public skill entries | 501 | Names, short descriptions, categories, and available sources |
 | Original published skills | 10 | Full source in this repository's skills folder |
 | Other authors' skills | 362 | Links to original repositories or maintained sources |
 | Ownership not verified | 133 | Reference entries only; not claimed as original work |

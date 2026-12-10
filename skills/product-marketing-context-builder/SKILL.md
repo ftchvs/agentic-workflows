@@ -28,8 +28,8 @@ claims, proof, open questions, forbidden language, and approval needs.
 
 Use synthetic values in public examples:
 
-- brand: `Acme Sleep`
-- product: educational sleep coaching companion
+- brand: `Acme Fit`
+- product: educational fitness coaching companion
 - domain: `https://www.example.com`
 - conversion goal: waitlist signup
 - proof source: `examples/acme-claims.csv`
@@ -122,16 +122,18 @@ If the `agentic-workflows` repo is not available, record the approval inline wit
 
 ## Public-Safe Example
 
-Scenario: Acme Sleep needs a context artifact before ad preflight and SEO work.
+Scenario: Acme Fit needs a context artifact before ad preflight and SEO work.
 
 Safe context notes:
 
-- The audience is "adults exploring better sleep routines."
+- The audience is "adults exploring better workout routines."
 - The conversion goal is "join a waitlist."
-- The phrase "diagnoses sleep disorders" is forbidden.
-- The phrase "educational sleep-health signals" is allowed only with an
+- The phrase "diagnoses heart conditions" is forbidden.
+- The phrase "educational heart-health signals" is allowed only with an
   informational disclaimer.
 - Proof points are synthetic and marked as examples.
+
+## Safety
 
 Never include in output or public artifacts:
 

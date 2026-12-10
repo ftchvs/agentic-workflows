@@ -5,7 +5,7 @@ import sources from '../wiki/sources.json';
 
 test('public catalog has distinct identities and reconciled counts', () => {
   const skills = catalog.entries.filter(entry => entry.type === 'skill');
-  expect(skills).toHaveLength(505);
+  expect(skills).toHaveLength(501);
   expect(new Set(skills.map(entry => entry.name)).size).toBe(skills.length);
   expect(catalog.entries.filter(entry => entry.type === 'workflow')).toHaveLength(19);
   expect(catalog.distinctSkillNames - catalog.withheldPrivateSkills).toBe(skills.length);

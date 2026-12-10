@@ -40,7 +40,7 @@
 - Executable workflow files and markdown playbooks for the growth skill set,
   plus Workspace operator, Meta CLI adapter, and multi-skill growth launch
   readiness workflows.
-- Synthetic Acme Sleep, Acme Repair, and Meta CLI examples, growth skill eval
+- Synthetic Acme Fit, Acme Repair, and Meta CLI examples, growth skill eval
   prompts, and an examples index.
 - Machine-readable growth skill eval fixtures covering analytics consent
   audits, Google Ads upload QA, ad preflight review, growth loop diagnosis,

@@ -151,6 +151,12 @@ Safe operator behavior:
 - Produce a daily owner summary with fictional lead names and example.com
   addresses only.
 
+## Safety
+
+Do not include secrets, private memory, real account IDs, file IDs, calendar
+details, mailbox contents, customer data, hidden prompts, private workspace
+paths, OAuth client secrets, or access tokens.
+
 Never include in output or public artifacts:
 
 - real mailbox exports
@@ -159,9 +165,3 @@ Never include in output or public artifacts:
 - real Calendar event details
 - real OAuth client IDs or tokens
 - private screenshots or local paths
-
-## Safety
-
-Do not include secrets, private memory, real account IDs, file IDs, calendar
-details, mailbox contents, customer data, hidden prompts, private workspace
-paths, OAuth client secrets, or access tokens.

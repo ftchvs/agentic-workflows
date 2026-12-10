@@ -31,10 +31,10 @@ requirements before a paid-social campaign is submitted, enabled, or scaled.
 
 Use synthetic values in public examples:
 
-- brand: `Acme Sleep`
+- brand: `Acme Fit`
 - platform: `Meta Ads`
-- campaign: `C1_US_Traffic_AcmeSleep_Prospecting`
-- destination: `https://www.example.com/sleep-check`
+- campaign: `C1_US_Traffic_AcmeFit_Prospecting`
+- destination: `https://www.example.com/fitness-check`
 - event: `landing_page_view`
 - budget: `$50/day`
 
@@ -122,7 +122,7 @@ If the `agentic-workflows` repo is not available, record the approval inline wit
 
 ## Public-Safe Example
 
-Scenario: Acme Sleep is launching a fictional traffic campaign on Meta Ads.
+Scenario: Acme Fit is launching a fictional traffic campaign on Meta Ads.
 
 Safe gate result:
 
@@ -132,6 +132,8 @@ Safe gate result:
 - Sensitive downstream events such as questionnaire answers and health-derived
   results are excluded.
 - The report stops before upload, submission, enablement, or spend scaling.
+
+## Safety
 
 Never include in output or public artifacts:
 

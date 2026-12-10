@@ -29,11 +29,11 @@ and verification evidence.
 
 Use synthetic values in public examples:
 
-- brand: `Acme Sleep`
+- brand: `Acme Fit`
 - production domain: `https://www.example.com`
 - sitemap: `https://www.example.com/sitemap.xml`
 - robots: `https://www.example.com/robots.txt`
-- page: `https://www.example.com/sleep-check`
+- page: `https://www.example.com/fitness-check`
 
 ## Authority
 
@@ -120,7 +120,7 @@ If the `agentic-workflows` repo is not available, record the approval inline wit
 
 ## Public-Safe Example
 
-Scenario: Acme Sleep is launching `https://www.example.com/sleep-check`.
+Scenario: Acme Fit is launching `https://www.example.com/fitness-check`.
 
 Safe audit result:
 
@@ -130,6 +130,8 @@ Safe audit result:
 - App-only or API routes are blocked or omitted.
 - Search Console is marked `not checked` because no real account access was
   used.
+
+## Safety
 
 Never include in output or public artifacts:
 

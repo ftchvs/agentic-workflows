@@ -9,7 +9,7 @@ work.
 ## What this is
 
 For a browsable reference, see the [skills and workflows wiki](wiki/README.md):
-505 distinct skill entries and 19 workflow playbooks. Original skills are
+501 distinct skill entries and 19 workflow playbooks. Original skills are
 published here; other authors' skills link to their original repositories.
 Unverified ownership stays separate and is not claimed as original work.
 
@@ -241,7 +241,7 @@ Current skills:
 Use [growth skill eval prompts](examples/growth-skill-evals/README.md),
 [operator skill eval prompts](examples/operator-skill-evals/README.md), and
 the machine-readable eval fixtures beside them to test skills with synthetic
-Acme Sleep or Acme Repair scenarios and a shared scoring rubric.
+Acme Fit or Acme Repair scenarios and a shared scoring rubric.
 
 Validate skills and public-facing files with:
 

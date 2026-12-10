@@ -1,6 +1,6 @@
 # Fictional Meta Ads CLI example
 
-Scenario: Acme Sleep is a fictional sleep coaching product preparing a small
+Scenario: Acme Fit is a fictional fitness coaching product preparing a small
 Meta traffic campaign. The team wants an AI operator to inspect planned
 structure, draft payloads, and produce approval records without authenticating
 or touching a real ad account by default.
@@ -23,8 +23,8 @@ Use these artifacts together:
 - Ad account: `act_0000000000`
 - Pixel or dataset: `dataset_example`
 - Catalog: `catalog_example`
-- Campaign: `C1_US_Traffic_AcmeSleep_Prospecting`
-- Destination: `https://www.example.com/sleep-check`
+- Campaign: `C1_US_Traffic_AcmeFit_Prospecting`
+- Destination: `https://www.example.com/fitness-check`
 - Daily budget: `$50`
 
 ## Asset boundary
@@ -68,12 +68,12 @@ Requires approval:
 ## Draft payload checklist
 
 ```md
-# Meta campaign payload checklist: Acme Sleep
+# Meta campaign payload checklist: Acme Fit
 
 ## Campaign
 - Objective: traffic
 - Status: draft only
-- Destination: https://www.example.com/sleep-check
+- Destination: https://www.example.com/fitness-check
 
 ## Ad set
 - Budget: $50 per day
@@ -111,7 +111,7 @@ Stop before:
 ## Output artifact
 
 ```md
-# Meta Ads CLI dry-run adapter: Acme Sleep traffic test
+# Meta Ads CLI dry-run adapter: Acme Fit traffic test
 
 ## Summary
 - Synthetic command plan drafted.

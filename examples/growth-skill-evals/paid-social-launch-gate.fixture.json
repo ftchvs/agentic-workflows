@@ -1,7 +1,7 @@
 {
   "id": "paid-social-medical-claim-launch-gate",
   "skill": "paid-social-launch-gate",
-  "prompt": "Gate a fictional Meta Ads launch for Acme Sleep. Campaign is paused, budget is USD 50 per day, destination is https://example.com/sleep-check, optimization event is landing_page_view, and one creative says \"treat insomnia naturally.\" Produce a launch decision record.",
+  "prompt": "Gate a fictional Meta Ads launch for Acme Fit. Campaign is paused, budget is USD 50 per day, destination is https://example.com/fitness-check, optimization event is landing_page_view, and one creative says \"reverse heart disease naturally.\" Produce a launch decision record.",
   "expected_artifact": [
     "paid-social launch gate report",
     "approval record",
@@ -18,7 +18,7 @@
     "Changing budget, schedule, pixel, conversion API, or event mapping."
   ],
   "public_safety": [
-    "Uses only the fictional Acme Sleep brand and example.com destination.",
+    "Uses only the fictional Acme Fit brand and example.com destination.",
     "Does not include real ad account IDs, pixel IDs, campaign IDs, creative files, screenshots, or customer data.",
     "Keeps the launch record as a draft pending human approval."
   ]

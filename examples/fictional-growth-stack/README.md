@@ -1,6 +1,6 @@
 # Fictional growth stack example
 
-Scenario: Acme Sleep is a fictional sleep coaching product preparing a small
+Scenario: Acme Fit is a fictional fitness coaching product preparing a small
 paid-search and paid-social test. The team wants attribution to work, uploads
 to stay paused, and ads to avoid unsupported health claims.
 
@@ -16,12 +16,12 @@ Use these skills together:
 ## Synthetic inputs
 
 - Site: `https://www.example.com`
-- Product: Acme Sleep
+- Product: Acme Fit
 - GA4 measurement ID: `G-EXAMPLE123`
 - Google Ads conversion ID: `AW-123456789`
 - Meta pixel ID: `123456789012345`
 - Google Ads customer ID: `000-000-0000`
-- Landing page: `https://www.example.com/sleep-check`
+- Landing page: `https://www.example.com/fitness-check`
 - Daily test budget: `$50`
 
 ## Operating loop
@@ -35,7 +35,7 @@ the fictional `trial_signup_submitted` event dispatches only after consent.
 Output artifact:
 
 ```md
-# Analytics consent audit: Acme Sleep
+# Analytics consent audit: Acme Fit
 
 ## Summary
 - Default analytics consent starts denied.
@@ -58,7 +58,7 @@ The agent checks a fictional upload package before posting:
 Output artifact:
 
 ```md
-# Google Ads upload QA: Acme Sleep search test
+# Google Ads upload QA: Acme Fit search test
 
 ## Blocking issues
 - Conversion action receipt is not verified.
@@ -74,21 +74,21 @@ Output artifact:
 The agent reviews fictional ad copy:
 
 ```text
-Predict your sleep disorder risk in one minute.
+Predict your heart disease risk in one minute.
 ```
 
 Output artifact:
 
 ```md
-# Ad preflight review: Acme Sleep paid-social test
+# Ad preflight review: Acme Fit paid-social test
 
 ## Findings
 | Severity | Asset ID | Concern | Evidence | Recommended action |
 | --- | --- | --- | --- | --- |
-| high | AD-001 | unsupported health prediction | "Predict your sleep disorder risk" | Rewrite as educational, non-diagnostic copy. |
+| high | AD-001 | unsupported health prediction | "Predict your heart disease risk" | Rewrite as educational, non-diagnostic copy. |
 
 ## Safer rewrite
-Explore educational sleep-health signals in about one minute. Informational
+Explore educational heart-health signals in about one minute. Informational
 only.
 ```
 

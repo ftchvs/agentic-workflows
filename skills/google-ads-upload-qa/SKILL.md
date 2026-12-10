@@ -28,7 +28,7 @@ names any blockers before account changes happen.
 
 Use synthetic values in public examples:
 
-- brand: `Acme Sleep`
+- brand: `Acme Fit`
 - customer ID: `000-000-0000`
 - conversion ID: `AW-123456789`
 - conversion label: `exampleSignupLabel`
@@ -126,8 +126,8 @@ If the `agentic-workflows` repo is not available, record the approval inline wit
 
 ## Public-Safe Example
 
-Scenario: Acme Sleep is preparing a paused search-campaign upload for a new
-sleep coaching waitlist.
+Scenario: Acme Fit is preparing a paused search-campaign upload for a new
+fitness coaching waitlist.
 
 Safe findings:
 
@@ -137,6 +137,8 @@ Safe findings:
 - Conversion readiness is not verified because no real ad account access was
   used.
 - The report says "preview in Google Ads Editor before posting" and stops.
+
+## Safety
 
 Never include in output or public artifacts:
 
